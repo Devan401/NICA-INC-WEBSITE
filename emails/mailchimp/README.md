@@ -68,3 +68,16 @@ Before sending, set the campaign's **Reply-to** address to the inbox where you w
 
 Colors: navy `#0C1F3D`, gold `#C69A3D` / `#E3C274`, light blue `#EEF3FA`, fall rust `#B5552B`,
 page background `#F4EEE4`.
+
+## Christmas greeting (`christmas/`)
+
+A Merry Christmas note from Tommy, worded to suit both members and business clients.
+
+**Use it:** Mailchimp → Email templates → Create template → Code your own → **Paste in code**,
+then paste all of `christmas/nica-christmas.html`. The logo and signature load from this public
+GitHub repo (the files in `fall-member-checkin/`), so keep the repo public.
+
+- **Subject:** Merry Christmas from all of us at NICA 🎄
+- **Preview text:** Thank you for your hard work and your trust this year.
+
+Colors: the usual navy and gold, plus evergreen `#1F4D3A` and page background `#EDF1EC`.
