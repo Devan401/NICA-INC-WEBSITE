@@ -71,13 +71,13 @@ page background `#F4EEE4`.
 
 ## Christmas greeting (`christmas/`)
 
-A Merry Christmas note from Tommy, worded to suit both members and business clients.
+A Merry Christmas note from Tommy to NICA's independent contractor members. Not worded for business clients.
 
 **Use it:** Mailchimp → Email templates → Create template → Code your own → **Paste in code**,
 then paste all of `christmas/nica-christmas.html`. The logo and signature load from this public
 GitHub repo (the files in `fall-member-checkin/`), so keep the repo public.
 
 - **Subject:** Merry Christmas from all of us at NICA 🎄
-- **Preview text:** Thank you for your hard work and your trust this year.
+- **Preview text:** To the independent contractors who make NICA what it is: thank you.
 
 Colors: the usual navy and gold, plus evergreen `#1F4D3A` and page background `#EDF1EC`.
