@@ -81,3 +81,11 @@ GitHub repo, like the fall paste version.
 - **Subject:** Thank you for a great year
 - **Preview text:** A note of thanks from NICA, plus a few year-end reminders.
 - Set the campaign's **Reply-to** address to a monitored inbox; the letter invites replies.
+
+## Christmas contractor letter (`christmas-contractors/`)
+
+A short Merry Christmas note from Tommy to independent contractors. Paste
+`christmas-contractors/christmas-contractors.html` into Mailchimp the same way as the year-end letter.
+
+- **Subject:** Merry Christmas from NICA 🎄
+- **Preview text:** Warm wishes to you and your family, and thank you for all you do.
