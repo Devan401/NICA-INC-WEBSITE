@@ -89,3 +89,7 @@ A short Merry Christmas note from Tommy to independent contractors. Paste
 
 - **Subject:** Merry Christmas from NICA 🎄
 - **Preview text:** Warm wishes to you and your family, and thank you for all you do.
+
+**If the full code doesn't work:** paste `christmas-contractors/christmas-simple.html` into a **Code** content
+block in the regular email builder, or upload `christmas-contractors/NICA-Merry-Christmas.png` to an **Image** block.
+Neither has an unsubscribe footer, so keep Mailchimp's own footer in the email.
