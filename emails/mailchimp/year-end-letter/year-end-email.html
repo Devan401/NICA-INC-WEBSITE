@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NICA Year-End Email</title>
+<style>body{margin:0;background:#E6EBF2;font-family:Arial,Helvetica,sans-serif}
+#bar{background:#fff;border-bottom:1px solid #C9D3E0;padding:16px;text-align:center;color:#0C1F3D;font-size:15px;line-height:22px;margin-bottom:24px}
+#bar button{font:bold 16px Arial;background:#0C1F3D;color:#fff;border:0;border-radius:6px;padding:12px 24px;margin-bottom:8px;cursor:pointer}
+#email{max-width:600px;margin:0 auto 40px}</style></head><body>
+<div id="bar"><button id="copy">Copy email</button><div id="msg" role="status">Click the button, then paste into a new email.</div><div>Subject: <b>Thank you for a great year</b></div></div>
+<div id="email"><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" align="center" bgcolor="#FFFFFF" style="width:100%; max-width:600px; margin:0 auto; background-color:#FFFFFF; border-collapse:collapse;">
+<tr><td style="padding:0;"><img src="https://raw.githubusercontent.com/Devan401/NICA-INC-WEBSITE/ec06681676d8663f9d340454b078d298909a545b/emails/mailchimp/year-end-letter/winter-banner.png" width="600" height="340" alt="NICA: Thank You for a Great Year" style="display:block; width:600px; max-width:100%; height:auto; border:0;"></td></tr>
+<tr><td style="padding:16px 40px 6px 40px;">
+<p style="margin:0 0 18px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; color:#2C3C58;">Hello,</p>
+<p style="margin:0 0 18px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; color:#2C3C58;">As the year comes to a close, I wanted to take a moment to thank you for your business and your continued trust in NICA.</p>
+<p style="margin:0 0 18px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; color:#2C3C58;">For over thirty-five years, we have focused on supporting independent contractors and the companies that work with them. That work depends on strong relationships with companies like yours, and we don&rsquo;t take that for granted.</p>
+<p style="margin:0 0 18px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; color:#2C3C58;">As you plan for the new year, I&rsquo;d like to hear from you. If your needs are changing, or if there is something we could be doing better, just reply to this email or call us at 800.551.6422.</p>
+<p style="margin:0 0 18px 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; color:#2C3C58;">From all of us at NICA, we wish you, your team, and your families a happy holiday season and a healthy, successful New Year.</p>
+</td></tr>
+<tr><td style="padding:0 40px 24px 40px; font-family:Arial, Helvetica, sans-serif;">
+<p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; color:#2C3C58;">Best,</p>
+<img src="https://raw.githubusercontent.com/Devan401/NICA-INC-WEBSITE/4320a14d586929c2d422f7b025b4a87f4d5af8ca/emails/mailchimp/fall-member-checkin/tommy-signature.png" width="180" height="35" alt="Tommy" style="display:block; width:180px; height:35px; margin:4px 0 8px 0; border:0;">
+<p style="margin:0; font-family:Georgia, 'Times New Roman', serif; font-size:18px; line-height:26px; color:#0C1F3D;">Tommy</p>
+<p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:14px; line-height:22px; color:#6B7A90;">Founder &amp; President, NICA</p>
+</td></tr>
+<tr><td align="center" style="padding:0 20px; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:20px; color:#16294D; text-align:center;"><a href="tel:+18005516422" style="color:#16294D; text-decoration:none;">800.551.6422</a> &bull; <a href="mailto:nicastaff@mynica.com" style="color:#16294D; text-decoration:none;">nicastaff@mynica.com</a> &bull; <a href="https://www.mynica.com" style="color:#16294D; text-decoration:none;">mynica.com</a></td></tr>
+<tr><td style="padding:0;"><img src="https://raw.githubusercontent.com/Devan401/NICA-INC-WEBSITE/ec06681676d8663f9d340454b078d298909a545b/emails/mailchimp/year-end-letter/winter-footer.png" width="600" height="170" alt="Independent. NOT ALONE." style="display:block; width:600px; max-width:100%; height:auto; border:0;"></td></tr>
+</table></div>
+<script>
+document.getElementById('copy').onclick=function(){
+var el=document.getElementById('email'),s=getSelection(),r=document.createRange(),ok=false;
+r.selectNodeContents(el);s.removeAllRanges();s.addRange(r);
+function h(e){e.clipboardData.setData('text/html',el.innerHTML);e.clipboardData.setData('text/plain',el.innerText);e.preventDefault()}
+document.addEventListener('copy',h);try{ok=document.execCommand('copy')}catch(x){}document.removeEventListener('copy',h);
+if(ok)s.removeAllRanges();
+document.getElementById('msg').textContent=ok?'Copied. Now paste into a new email.':'The email is selected. Press Ctrl+C (Cmd+C on a Mac) to copy it.'};
+</script></body></html>
