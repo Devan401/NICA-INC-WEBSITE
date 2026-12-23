@@ -68,3 +68,16 @@ Before sending, set the campaign's **Reply-to** address to the inbox where you w
 
 Colors: navy `#0C1F3D`, gold `#C69A3D` / `#E3C274`, light blue `#EEF3FA`, fall rust `#B5552B`,
 page background `#F4EEE4`.
+
+## Year-end contractor letter (`year-end-contractors/`)
+
+A year-end thank-you from Tommy to independent contractors, with a short checklist (contact
+information, tax season, insurance) and a call button.
+
+**Use it:** Mailchimp → Email templates → Create template → Code your own → **Paste in code**,
+then paste `year-end-contractors/year-end-contractors.html`. The logo and signature load from this public
+GitHub repo, like the fall paste version.
+
+- **Subject:** Thank you for a great year
+- **Preview text:** A note of thanks from NICA, plus a few year-end reminders.
+- Set the campaign's **Reply-to** address to a monitored inbox; the letter invites replies.
